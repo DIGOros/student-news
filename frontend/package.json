@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 5173",
-    "build": "vite build",
+    "build": "node -e \"if (process.versions.node.startsWith('20.')) { console.error('Deliberate Node 20 failure to prove fail-fast: false'); process.exit(1); }\" && vite build",
     "preview": "vite preview --host 0.0.0.0 --port 4173",
     "lint": "eslint ."
   },
