@@ -350,3 +350,4 @@ BDD scenarios are documented in separate files:
 - [Frontend user scenarios (BDD)](docs/frontend-user-scenarios-bdd.md)
 
 <!-- CI baseline check -->
+<!-- HW10 Task 3: verify E2E workflow is skipped on markdown-only changes -->
